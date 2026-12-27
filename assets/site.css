@@ -3,6 +3,26 @@ body{margin:0}img{max-width:100%}[hidden]{display:none!important}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .policy h2{font-size:19px;margin-top:12px;color:var(--ink)}
 .policy{max-width:760px}
+.prof-side{display:grid;gap:20px;align-content:start}
+.prof-side .av{display:block;width:240px;aspect-ratio:4/5;border-radius:2px;background:var(--line) no-repeat;background-size:cover;background-position:50% 0!important}
+.prof-side .f{font-size:15px;font-weight:600;color:var(--teal-ink)}
+.prof-list{list-style:none;padding:20px 0 0;border-top:1px solid var(--line);display:grid;gap:8px;color:var(--ink)}
+.prof-list li::before{content:"+ ";color:var(--teal)}
+.prof-areas{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}
+.prof-posts{list-style:none;padding:0;border-top:1px solid var(--rule)}
+.prof-posts li{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.prof-posts a{font-weight:600;color:var(--ink);text-decoration:none}
+.prof-posts a:hover{text-decoration:underline;text-underline-offset:5px}
+.prof-posts time{flex:none;font-size:14px;color:var(--muted)}
+.author{display:flex;gap:20px;align-items:center;border-top:1px solid var(--rule);padding-top:24px}
+.author .av{flex:none;width:84px;height:84px;border-radius:50%;background:var(--line) no-repeat;background-size:150%;background-position-y:0!important}
+.author .lbl{margin-bottom:4px}
+.author .n{font-size:18px;font-weight:700}
+.author .n a{color:var(--ink);text-underline-offset:5px}
+.author .n small{font-size:14px;font-weight:400;color:var(--muted)}
+.author .f{font-size:14px;color:var(--muted)}
+.byline b a{color:inherit;text-underline-offset:4px}
+@media (max-width:640px){.prof-posts li{display:grid;gap:4px}.prof-side .av{width:200px}}
 
 /* v9 Layout: 법률 에디토리얼. 왼쪽 섹션 제목 / 오른쪽 본문의 2단 그리드, 선과 여백으로만 구분.
    남색(CI)은 첫 화면·원칙·상담 띠·하단에만, 청록(CI)은 '+' 기호와 강조에만 쓴다. 해시로 페이지 전환. */
